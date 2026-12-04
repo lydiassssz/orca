@@ -1148,6 +1148,7 @@
       "sameBuildFailed": "Your computer is still serving the same app build. Update Orca on your computer or check diagnostics.",
       "generationUnreadableDetail": "The cached app files could not be read.",
       "pageFaultDetail": "The app ran into an error while opening.",
+      "pageFaultReopenHint": "If this stays, go back and open this computer again.",
       "documentLoadTimeoutDetail": "The app took too long to load.",
       "pageReadyTimeoutDetail": "The app loaded, but did not finish starting.",
       "documentLoadFailedDetail": "The page could not be loaded.",

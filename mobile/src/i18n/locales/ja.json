@@ -5551,6 +5551,7 @@
       "sameBuildFailed": "お使いのコンピュータは同じアプリビルドを配信し続けています。コンピュータ上の Orca をアップデートするか、診断を確認してください。",
       "generationUnreadableDetail": "キャッシュされたアプリファイルを読み込めませんでした。",
       "pageFaultDetail": "アプリを開く途中でエラーが発生しました。",
+      "pageFaultReopenHint": "このままの場合は、戻ってこのコンピューターを開き直してください。",
       "documentLoadTimeoutDetail": "アプリの読み込みに時間がかかりすぎました。",
       "pageReadyTimeoutDetail": "アプリは読み込まれましたが、起動が完了しませんでした。",
       "documentLoadFailedDetail": "ページを読み込めませんでした。",
