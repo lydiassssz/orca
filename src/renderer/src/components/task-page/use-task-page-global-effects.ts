@@ -1,4 +1,4 @@
-import type { TaskPageJiraSummaryGenerationModel } from './jira/creation/use-task-page-jira-summary-generation'
+import type { TaskPageGitLabIssueCreationModel } from './gitlab/creation/use-task-page-gitlab-issue-creation'
 import { useEffect } from 'react'
 import { addAppKeyListener, removeAppKeyListener } from '@/lib/keyboard/app-keyboard-router'
 import { hasVisibleOverlay } from '@/lib/overlay-interaction/visible-overlay'
@@ -22,7 +22,7 @@ function isTaskPageEscapeTarget(target: HTMLElement): boolean {
   )
 }
 
-export function useTaskPageGlobalEffects(model: TaskPageJiraSummaryGenerationModel) {
+export function useTaskPageGlobalEffects(model: TaskPageGitLabIssueCreationModel) {
   const {
     closeTaskPage,
     closeTaskDetailPage,
@@ -46,7 +46,8 @@ export function useTaskPageGlobalEffects(model: TaskPageJiraSummaryGenerationMod
     selectedLinearIssue,
     selectedJiraIssue,
     newLinearIssueOpen,
-    newJiraIssueOpen
+    newJiraIssueOpen,
+    newGitLabIssueOpen
   } = model
   const githubTasksBusy = githubListPending || tasksRefreshing || tasksFiltering
   // GitHub and Linear details replace the list in-page; the Jira detail is a Sheet that owns Esc.
@@ -60,6 +61,7 @@ export function useTaskPageGlobalEffects(model: TaskPageJiraSummaryGenerationMod
       newIssueOpen ||
       newLinearIssueOpen ||
       newJiraIssueOpen ||
+      newGitLabIssueOpen ||
       activeModal !== 'none'
     ) {
       return
@@ -108,6 +110,7 @@ export function useTaskPageGlobalEffects(model: TaskPageJiraSummaryGenerationMod
     newIssueOpen,
     newLinearIssueOpen,
     newJiraIssueOpen,
+    newGitLabIssueOpen,
     selectedJiraIssue
   ])
   useEffect(() => {
